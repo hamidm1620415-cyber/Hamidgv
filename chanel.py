@@ -519,4 +519,4 @@ async def hhh(ctx):
     await ctx.guild.create_text_channel("hhh")
     await ctx.guild.create_text_channel("hhh")
     await ctx.guild.create_text_channel("hhh")
-bot.run("MTUyNTkyNzgzODUzMDkzMjg0Ng.GSAMlD.NzecnIsVkmC8VFEzlvmhs_vgYdk0w9q37hGgFs")
+bot.run("")
